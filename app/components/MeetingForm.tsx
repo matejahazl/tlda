@@ -102,12 +102,12 @@ export function MeetingForm() {
                     }}
                 />
 
-                {showBanner && (
+                {showBanner ? (
                     <ErrorBanner
                         title="Couldn't extract action items"
                         message={`${extractError.message} Your notes are still here.`}
                     />
-                )}
+                ) : null}
 
                 <Button
                     type="submit"

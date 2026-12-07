@@ -22,18 +22,18 @@ export function MeetingList({ initialCursor }: MeetingListProps) {
             aria-label="Meetings"
             className="flex min-w-0 flex-[999_1_560px] flex-col gap-[20px]"
         >
-            {isExtracting && <SkeletonCard />}
+            {isExtracting ? <SkeletonCard /> : null}
             {meetings.map((meeting) => (
                 <MeetingCard key={meeting.id} meeting={meeting} />
             ))}
-            {hasMore && (
+            {hasMore ? (
                 <LoadMore
                     pending={pending}
                     failed={failed}
                     onLoadMore={() => void loadMore()}
                 />
-            )}
-            {meetings.length === 0 && !isExtracting && !hasMore && (
+            ) : null}
+            {meetings.length === 0 && !isExtracting && !hasMore ? (
                 <div className="flex flex-col items-center gap-[6px] rounded-[16px] px-[32px] py-[56px] text-center shadow-field">
                     <h2 className="text-heading">No meetings yet</h2>
                     <p className="max-w-[320px] text-pretty text-muted">
@@ -41,7 +41,7 @@ export function MeetingList({ initialCursor }: MeetingListProps) {
                         up here, ready to track.
                     </p>
                 </div>
-            )}
+            ) : null}
             {/* always rendered, so screen readers pick up the first message too */}
             <p aria-live="polite" className="sr-only">
                 {listAnnouncement}

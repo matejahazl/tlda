@@ -22,11 +22,11 @@ export function TextInput({ id, label, error, ...rest }: TextInputProps) {
                 aria-invalid={Boolean(error)}
                 aria-describedby={error ? hintId : undefined}
             />
-            {error && (
+            {error ? (
                 <p id={hintId} className="text-meta">
                     {error}
                 </p>
-            )}
+            ) : null}
         </div>
     )
 }

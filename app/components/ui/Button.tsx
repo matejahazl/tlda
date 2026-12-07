@@ -56,7 +56,7 @@ export function Button({
             aria-busy={pending}
             className={`${BASE_CLASSES} ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]}`}
         >
-            {pending && <Spinner tone={SPINNER_TONES[variant]} />}
+            {pending ? <Spinner tone={SPINNER_TONES[variant]} /> : null}
             {children}
         </button>
     )

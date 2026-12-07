@@ -72,9 +72,9 @@ export function Dialog({
                         {description}
                     </p>
                 </div>
-                {errorMessage !== null && (
+                {errorMessage !== null ? (
                     <DialogError title={errorTitle} message={errorMessage} />
-                )}
+                ) : null}
                 <div className="flex flex-wrap justify-end gap-[8px]">
                     <Button
                         variant="secondary"

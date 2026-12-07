@@ -77,18 +77,18 @@ export function AskPanel() {
                     {SUBMIT_LABELS[phase]}
                 </Button>
 
-                {isAsking && <AnswerSkeleton />}
+                {isAsking ? <AnswerSkeleton /> : null}
 
-                {error && !serverError && (
+                {error && !serverError ? (
                     <ErrorBanner
                         title="Couldn't answer that"
                         message={error.message}
                     />
-                )}
+                ) : null}
 
-                {phase === "answered" && answer && (
+                {phase === "answered" && answer ? (
                     <AnswerBox answer={answer} />
-                )}
+                ) : null}
 
                 <p aria-live="polite" className="min-h-[21px] text-meta">
                     {PHASE_MESSAGES[phase]}
@@ -124,12 +124,12 @@ function AnswerBox({ answer }: AnswerBoxProps) {
             <p className="whitespace-pre-line text-pretty wrap-anywhere">
                 {answer.answer}
             </p>
-            {answer.sources.length > 0 && (
+            {answer.sources.length > 0 ? (
                 <p className="text-meta wrap-anywhere">
                     Based on:{" "}
                     {answer.sources.map((source) => source.title).join(", ")}
                 </p>
-            )}
+            ) : null}
         </div>
     )
 }

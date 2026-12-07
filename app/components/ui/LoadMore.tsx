@@ -9,11 +9,11 @@ type LoadMoreProps = {
 export function LoadMore({ pending, failed, onLoadMore }: LoadMoreProps) {
     return (
         <div className="flex flex-col items-center gap-[10px] pt-[4px]">
-            {failed && (
+            {failed ? (
                 <p role="alert" className="text-meta text-danger-ink">
                     Couldn&apos;t load more items.
                 </p>
-            )}
+            ) : null}
             <Button
                 variant="secondary"
                 size="sm"
