@@ -1,4 +1,4 @@
-import type { Meeting } from "@/lib/shared"
+import type { Meeting } from "@/lib/shared/types"
 
 const DATE_FORMAT = new Intl.DateTimeFormat("en-US", {
     weekday: "short",

@@ -1,6 +1,9 @@
 import { parseOrThrow, readJson } from "@/lib/server/validate"
 import { withApi } from "@/lib/server/withApi"
-import { createMeetingSchema, listMeetingsQuerySchema } from "@/lib/shared"
+import {
+    createMeetingSchema,
+    listMeetingsQuerySchema,
+} from "@/lib/shared/schemas"
 import { getMeetingService } from "@/services"
 
 export const runtime = "nodejs" // better-sqlite3 needs Node

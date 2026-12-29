@@ -1,6 +1,7 @@
 // What LlmIntegrationService takes from and returns to the services.
 import type { z } from "zod"
-import type { AskSource, llmOutputSchema } from "@/lib/shared"
+import type { llmOutputSchema } from "@/lib/shared/schemas"
+import type { AskSource } from "@/lib/shared/types"
 import type { LlmUsage } from "./providers/types"
 
 // Failure reasons (mapped to error codes by LLM_FAILURE_CODES in lib/server/errors.ts)

@@ -1,11 +1,14 @@
 "use client"
 
 import { createContext, type ReactNode, use, useState } from "react"
-import { type CreatePhase, useCreateMeeting } from "@/app/hooks"
+import {
+    type CreatePhase,
+    useCreateMeeting,
+} from "@/app/hooks/useCreateMeeting"
 import type { ApiError } from "@/app/lib/apiClient"
 import { pluralize } from "@/app/lib/format"
 import { patchItem } from "@/app/lib/meetings"
-import type { ActionItem, CreateMeetingBody, Meeting } from "@/lib/shared"
+import type { ActionItem, CreateMeetingBody, Meeting } from "@/lib/shared/types"
 
 type PlannerContextValue = {
     meetings: Meeting[]

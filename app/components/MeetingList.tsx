@@ -1,8 +1,8 @@
-import { usePlanner } from "@/app/context"
-import { useLoadMeetings } from "@/app/hooks"
+import { usePlanner } from "@/app/context/PlannerContext"
+import { useLoadMeetings } from "@/app/hooks/useLoadMeetings"
 import { MeetingCard } from "./MeetingCard"
 import { SkeletonCard } from "./SkeletonCard"
-import { LoadMore } from "./ui"
+import { LoadMore } from "./ui/LoadMore"
 
 type MeetingListProps = {
     initialCursor: number | null

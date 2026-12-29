@@ -1,6 +1,7 @@
 import "server-only"
 import type { z } from "zod"
-import { AppError, fieldMessages } from "@/lib/shared"
+import { AppError } from "@/lib/shared/errors"
+import { fieldMessages } from "@/lib/shared/schemas"
 
 const JSON_CONTENT_TYPE = /^application\/json\s*(;.*)?$/i
 

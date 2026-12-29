@@ -1,9 +1,12 @@
 import { type SubmitEvent, useState } from "react"
-import { usePlanner } from "@/app/context"
-import type { CreatePhase } from "@/app/hooks"
+import { usePlanner } from "@/app/context/PlannerContext"
+import type { CreatePhase } from "@/app/hooks/useCreateMeeting"
 import { pluralize } from "@/app/lib/format"
-import { createMeetingSchema, fieldMessages } from "@/lib/shared"
-import { Button, ErrorBanner, Textarea, TextInput } from "./ui"
+import { createMeetingSchema, fieldMessages } from "@/lib/shared/schemas"
+import { Button } from "./ui/Button"
+import { ErrorBanner } from "./ui/ErrorBanner"
+import { Textarea } from "./ui/Textarea"
+import { TextInput } from "./ui/TextInput"
 
 const SUBMIT_LABELS: Record<CreatePhase, string> = {
     idle: "Extract action items",

@@ -1,11 +1,12 @@
 import { useState } from "react"
-import { usePlanner } from "@/app/context"
-import { usePatchItem } from "@/app/hooks"
+import { usePlanner } from "@/app/context/PlannerContext"
+import { usePatchItem } from "@/app/hooks/usePatchItem"
 import { countDone, formatDate } from "@/app/lib/format"
-import type { Meeting } from "@/lib/shared"
-import { DeleteMeetingDialog } from "./dialogs"
-import { TrashIcon } from "./icons"
-import { Button, StatusButtons } from "./ui"
+import type { Meeting } from "@/lib/shared/types"
+import { DeleteMeetingDialog } from "./dialogs/DeleteMeetingDialog"
+import { TrashIcon } from "./icons/TrashIcon"
+import { Button } from "./ui/Button"
+import { StatusButtons } from "./ui/StatusButtons"
 
 const LEAVE_DURATION_MS = 200 // matches the leave animation
 

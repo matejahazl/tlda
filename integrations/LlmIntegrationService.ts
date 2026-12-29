@@ -1,7 +1,7 @@
 import "server-only"
 import { z } from "zod"
-import type { AskSource } from "@/lib/shared"
-import { llmOutputSchema } from "@/lib/shared"
+import { llmOutputSchema } from "@/lib/shared/schemas"
+import type { AskSource } from "@/lib/shared/types"
 import { type LlmProvider, LlmUnavailableError } from "./providers/LlmProvider"
 import type {
     AgentMessage,

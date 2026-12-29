@@ -1,4 +1,4 @@
-import { useDeleteMeeting } from "@/app/hooks"
+import { useDeleteMeeting } from "@/app/hooks/useDeleteMeeting"
 import { pluralize } from "@/app/lib/format"
 import { Dialog } from "./Dialog"
 
