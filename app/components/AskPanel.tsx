@@ -1,8 +1,10 @@
 import { type SubmitEvent, useState } from "react"
-import { type AskPhase, useAsk } from "@/app/hooks"
-import type { AskAnswer } from "@/lib/shared"
-import { askSchema, fieldMessages } from "@/lib/shared"
-import { Button, ErrorBanner, TextInput } from "./ui"
+import { type AskPhase, useAsk } from "@/app/hooks/useAsk"
+import { askSchema, fieldMessages } from "@/lib/shared/schemas"
+import type { AskAnswer } from "@/lib/shared/types"
+import { Button } from "./ui/Button"
+import { ErrorBanner } from "./ui/ErrorBanner"
+import { TextInput } from "./ui/TextInput"
 
 const SUBMIT_LABELS: Record<AskPhase, string> = {
     idle: "Ask",

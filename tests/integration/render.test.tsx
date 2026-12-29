@@ -1,8 +1,8 @@
 import { renderToStaticMarkup } from "react-dom/server"
 import { describe, expect, it } from "vitest"
-import { Planner } from "@/app/components"
 import { MeetingForm } from "@/app/components/MeetingForm"
-import type { Meeting } from "@/lib/shared"
+import { Planner } from "@/app/components/Planner"
+import type { Meeting } from "@/lib/shared/types"
 
 const HTML = "<img src=x onerror=alert(1)>"
 

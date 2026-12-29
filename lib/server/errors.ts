@@ -2,8 +2,8 @@ import "server-only"
 import type {
     AgentFailureReason,
     ExtractionFailureReason,
-} from "@/integrations"
-import type { ErrorCode } from "@/lib/shared"
+} from "@/integrations/types"
+import type { ErrorCode } from "@/lib/shared/types"
 
 // Extraction and ask failure reasons, mapped to the codes the client sees
 export const LLM_FAILURE_CODES: Record<

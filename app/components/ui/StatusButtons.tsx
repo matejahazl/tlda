@@ -1,6 +1,8 @@
 import type { ComponentType } from "react"
-import type { ItemStatus } from "@/lib/shared"
-import { DoneIcon, InProgressIcon, OpenIcon } from "../icons"
+import type { ItemStatus } from "@/lib/shared/types"
+import { DoneIcon } from "../icons/DoneIcon"
+import { InProgressIcon } from "../icons/InProgressIcon"
+import { OpenIcon } from "../icons/OpenIcon"
 
 const STATUS_OPTIONS: {
     value: ItemStatus

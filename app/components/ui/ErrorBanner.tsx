@@ -1,4 +1,4 @@
-import { WarningIcon } from "../icons"
+import { WarningIcon } from "../icons/WarningIcon"
 
 type ErrorBannerProps = {
     title: string

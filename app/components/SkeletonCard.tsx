@@ -1,4 +1,4 @@
-import { Spinner } from "./ui"
+import { Spinner } from "./ui/Spinner"
 
 const SKELETON_WIDTHS = ["w-3/5", "w-1/2", "w-7/12"] // one per placeholder row
 

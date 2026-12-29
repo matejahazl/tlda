@@ -1,6 +1,6 @@
 import { parseOrThrow } from "@/lib/server/validate"
 import { withApi } from "@/lib/server/withApi"
-import { idSchema } from "@/lib/shared"
+import { idSchema } from "@/lib/shared/schemas"
 import { getMeetingService } from "@/services"
 
 export const runtime = "nodejs" // better-sqlite3 needs Node

@@ -11,22 +11,20 @@ import { PATCH } from "@/app/api/action-items/[id]/route"
 import { POST as ASK } from "@/app/api/ask/route"
 import { DELETE } from "@/app/api/meetings/[id]/route"
 import { GET, POST } from "@/app/api/meetings/route"
-import type { AgentMessage, ChatRequest } from "@/integrations"
-import {
-    LlmIntegrationService,
-    LlmUnavailableError,
-    MockProvider,
-} from "@/integrations"
 import {
     AGENT_MAX_ANSWER_LENGTH,
     AGENT_MAX_SOURCES,
     AGENT_MAX_TURNS,
+    LlmIntegrationService,
 } from "@/integrations/LlmIntegrationService"
+import { LlmUnavailableError } from "@/integrations/providers/LlmProvider"
 import type {
     MockChatStep,
     MockCompleteHandler,
 } from "@/integrations/providers/MockProvider"
-import { createDb, type Db } from "@/lib/server/db"
+import { MockProvider } from "@/integrations/providers/MockProvider"
+import type { AgentMessage, ChatRequest } from "@/integrations/providers/types"
+import { createDb, type Db } from "@/lib/server/db/client"
 import { actionItems, meetings } from "@/lib/server/db/schema"
 import type * as LoggerModule from "@/lib/server/logger"
 import { logger } from "@/lib/server/logger"
@@ -36,7 +34,7 @@ import {
     MAX_QUESTION_LENGTH,
     MAX_TITLE_LENGTH,
     MIN_NOTES_LENGTH,
-} from "@/lib/shared"
+} from "@/lib/shared/schemas"
 import { AskService } from "@/services/AskService"
 import { MAX_SEARCH_QUERY_LENGTH } from "@/services/askTools"
 import { MeetingService } from "@/services/MeetingService"

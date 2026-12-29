@@ -1,23 +1,23 @@
 import "server-only"
 import { desc, eq, lt } from "drizzle-orm"
 import type { Logger } from "pino"
-import type { LlmIntegrationService } from "@/integrations"
-import type { Db } from "@/lib/server/db"
+import type { LlmIntegrationService } from "@/integrations/LlmIntegrationService"
+import type { Db } from "@/lib/server/db/client"
 import {
     actionItems,
     ITEM_COLUMNS,
     MEETING_COLUMNS,
     meetings,
-} from "@/lib/server/db"
+} from "@/lib/server/db/schema"
 import { LLM_FAILURE_CODES } from "@/lib/server/errors"
+import { AppError, ERROR_TABLE } from "@/lib/shared/errors"
 import type {
     ActionItem,
     CreateMeetingInput,
     ItemStatus,
     Meeting,
     PaginatedMeetings,
-} from "@/lib/shared"
-import { AppError, ERROR_TABLE } from "@/lib/shared"
+} from "@/lib/shared/types"
 
 const DEFAULT_MEETING_TITLE = "Untitled meeting" // used when neither the user nor the model gives a valid title
 const MEETINGS_PAGE_SIZE = 5 // meetings per page of the list

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test"
-import { MAX_NOTES_LENGTH } from "@/lib/shared"
+import { MAX_NOTES_LENGTH } from "@/lib/shared/schemas"
 import {
     banner,
     clearMeetings,

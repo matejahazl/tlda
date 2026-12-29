@@ -1,5 +1,5 @@
-import type { ApiErrorBody, ErrorCode } from "@/lib/shared"
-import { ERROR_TABLE } from "@/lib/shared"
+import { ERROR_TABLE } from "@/lib/shared/errors"
+import type { ApiErrorBody, ErrorCode } from "@/lib/shared/types"
 
 type RequestOptions = {
     method?: "GET" | "POST" | "PATCH" | "DELETE"

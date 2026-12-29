@@ -1,10 +1,11 @@
 import "server-only"
 import type { Logger } from "pino"
-import type { AgentTool, LlmIntegrationService } from "@/integrations"
-import type { Db } from "@/lib/server/db"
+import type { LlmIntegrationService } from "@/integrations/LlmIntegrationService"
+import type { AgentTool } from "@/integrations/types"
+import type { Db } from "@/lib/server/db/client"
 import { LLM_FAILURE_CODES } from "@/lib/server/errors"
-import type { AskAnswer } from "@/lib/shared"
-import { AppError, ERROR_TABLE } from "@/lib/shared"
+import { AppError, ERROR_TABLE } from "@/lib/shared/errors"
+import type { AskAnswer } from "@/lib/shared/types"
 import { getMeetingTool, listMeetingsTool, searchItemsTool } from "./askTools"
 
 export class AskService {

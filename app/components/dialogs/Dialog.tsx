@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef } from "react"
-import { WarningIcon } from "../icons"
-import { Button } from "../ui"
+import { WarningIcon } from "../icons/WarningIcon"
+import { Button } from "../ui/Button"
 
 export type DialogProps = {
     open: boolean
